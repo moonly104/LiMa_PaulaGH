@@ -1,0 +1,87 @@
+a {
+    display: block;
+    padding: 0.25rem;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: lime;
+}
+
+ul > li {
+    position: relative;
+}
+
+ul > li > ul {
+    background-color: aqua;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    /*width: 200px;*/
+    width: max-content;
+    display: none;
+}
+
+ul > li:hover > ul {
+    display: block;
+}
+
+/* chapuza */
+
+li {
+    border: 1px solid black;
+    border-radius: 0.25rem;
+    /*width: 300px;*/
+    flex-grow: 1;
+}
+
+/*li:nth-child(3) {
+    flex-grow: 1;
+}*/
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+
+    /*display: flex;
+    flex-direction: column;*/
+
+    display: flex;
+}
+
+nav {
+    /*width: 200px;*/
+    background-color: pink;
+   /* height: 100vh;
+    width: 120px;
+    display: flex;
+    flex-direction: column-reverse;*/
+
+
+}
+
+
+
+.idk li:nth-child(1) {
+    flex-grow: 1;
+    min-width: 300px;
+}
+
+.idk li:nth-child(2) {
+    flex-grow: 4;
+}
+
+.abc li {
+    flex: 1;
+    border-radius: 0.25rem;
+    border: 1px solid black;
+}
+
+.abc ul {
+    list-style-type: none;
+    padding-left: 0;
+    display: flex;
+    /*justify-content: flex-end;*/
+    /*justify-content: space-evenly;*/
+    gap: 2rem;
+}

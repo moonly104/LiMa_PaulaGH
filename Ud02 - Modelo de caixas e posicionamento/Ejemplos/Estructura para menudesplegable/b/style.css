@@ -1,0 +1,42 @@
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    border: 1px solid black;
+    border-radius: 0.25rem;
+}
+
+a {
+    display: block;
+    padding: 0.25rem;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: lime;
+}
+
+nav {
+    width: 200px;
+    background-color: pink;
+}
+
+ul > li {
+    position: relative;
+}
+
+ul > li > ul {
+    background-color: aqua;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    /*width: 200px;*/
+    width: max-content;
+    display: none;
+}
+
+ul > li:hover > ul {
+    display: block;
+}

@@ -1,0 +1,215 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    box-sizing: border-box;
+}
+
+/* VARIABLES DE COLOR */
+
+:root {
+    /* Colores generales */
+    --color-texto: white;
+    --color-texto-secundario: #d9c9ed;
+
+    /* Fondos oscuros */
+    --color-fondo-cartel: rgba(20, 24, 55, 0.78);
+    --color-fondo-pie: #202548;
+    --color-fondo-artista: rgba(0, 0, 0, 0.75);
+
+    /* Portada */
+    --color-portada-superior: rgba(20, 15, 55, 0.25);
+    --color-portada-inferior: rgba(20, 15, 55, 0.85);
+    --color-borde-portada: rgba(255, 255, 255, 0.5);
+    --color-fecha: rgba(220, 170, 230, 0.25);
+
+    /* Presentación */
+    --color-presentacion-inicio: #594a9b;
+    --color-presentacion-medio: #a65eae;
+    --color-presentacion-final: #d77cae;
+
+    /* Artistas */
+    --color-borde-artista: rgba(0, 0, 0, 0.7);
+
+    /* Información */
+    --color-texto-informacion: #292e5b;
+    --color-fondo-informacion: #eee7f5;
+    --color-titulo-dato: #875a9c;
+
+    /* Sombras */
+    --color-sombra: #333;
+    --color-sombra-artistas: black;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    height: 120vh;
+    background-image: url(img/fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+/* CARTEL PRINCIPAL */
+
+.cartel {
+    height: 1000px;
+    width: 900px;
+    max-width: 100%;
+    margin: 0px auto;
+    margin-top: calc(calc(1000px - 900px)/2);
+    background-color: var(--color-fondo-cartel);
+    box-shadow: 0px 15px 100px var(--color-presentacion-inicio);
+    border-radius: 1rem;
+}
+
+/* PORTADA */
+
+.portada {
+    background-image: url(img/escenario.jpg);
+    background-attachment: scroll;
+    background-size: contain;
+    height: 445px;
+    border-radius: 1rem 1rem 0rem 0rem;
+    text-align: center;
+}
+
+.portada-contenido {
+    padding: 2rem 8rem;
+    border: 3px solid var(--color-borde-portada);
+    display: inline-block;
+    margin-top: calc(calc(445px - 325px)/2);
+}
+
+.etiqueta {
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+
+.portada h1 {
+    font-size: 4rem;
+    letter-spacing: 10px;
+}
+
+.subtitulo {
+    font-size: 1.5rem;
+}
+
+.fecha {
+    background-color: var(--color-fecha);
+    letter-spacing: 3px;
+}
+
+/* PRESENTACIÓN */
+
+.presentacion {
+    background: linear-gradient(to right, var(--color-presentacion-inicio), var(--color-presentacion-medio), var(--color-presentacion-final));
+    text-align: center;
+    padding: 0.10rem 2rem;
+}
+
+.presentacion h2 {
+    font-size: 2rem;
+}
+
+.presentacion p {
+    font-size: 1rem;
+    line-height: 1.7;
+    padding: 0px 7rem;
+}
+
+/* ARTISTAS */
+
+.artistas {
+    background-image: url(img/patron.jpg);
+    background-size: cover;
+    background-attachment: scroll;
+    padding: 2rem;
+    margin: 0px;
+}
+
+.artistas h2 {
+    letter-spacing: 4px;
+    text-align: center;
+}
+
+.lista-artistas {
+    text-align: center;
+}
+
+.artista {
+    background-color: var(--color-fondo-artista);
+    display: inline-block;
+    font-size: 1rem;
+    width: 32%;
+    padding: 0.1rem;
+    border: 3px solid var(--color-borde-artista);
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px var(--color-sombra-artistas);
+}
+
+.artista h3 {
+    font-size: 1.25rem;
+}
+
+.artista p {
+    font-size: 1rem;
+}
+
+/* INFORMACIÓN */
+
+.informacion {
+    background-color: var(--color-fondo-informacion);
+    margin: 0px;
+    padding: 1.5em;
+}
+
+.informacion h2 {
+    letter-spacing: 3px;
+    margin: 0px;
+    text-align: center;
+    color: var(--color-texto-informacion);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.datos {
+    text-align: center;
+}
+
+.dato {
+    display: inline-block;
+    font-size: 0.8rem;
+    width: 30%;
+    border-radius: 10px;
+}
+
+.dato h3 {
+    color: var(--color-titulo-dato);
+    font-size: 1.5rem;
+}
+
+.dato p {
+    font-size: 1rem;
+    color: var(--color-texto-informacion);
+}
+
+/* PIE */
+
+.pie {
+    background-color: var(--color-fondo-pie);
+    background-image: url(img/nota-musical.png);
+    background-size: 2.5rem;
+    background-repeat: no-repeat;
+    background-position: right;
+    border-radius: 0 0 1rem 1rem;
+    padding: 0.2rem 1rem;
+    margin: 0px;
+}
+
+.pie p {
+    letter-spacing: 2px;
+    text-align: center;
+}

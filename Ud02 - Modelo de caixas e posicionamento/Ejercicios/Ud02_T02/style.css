@@ -1,0 +1,139 @@
+:root {
+    --violeta-oscuro: rgb(54, 43, 91);
+    --gris: rgb(112, 119, 135);
+    --violeta-claro: rgb(195, 177, 235);
+    --borde: 2px solid rgba(145, 124, 190, 0.45);
+}
+
+html {
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #7775c9 0%, #bd83c2 48%, #75a9d4 100%);
+    color: var(--violeta-oscuro);
+}
+
+article {
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255, 0.55);
+    height: 650px;
+    width: 750px;
+    padding: 1rem;
+    margin: 0 auto;
+    margin-top: calc(calc(100vh - 650px) / 2);
+}
+
+header {
+    text-align: right;
+    border-bottom: var(--borde);
+    padding-bottom: 1em;
+}
+
+h1 {
+    font-size: 1.75rem;
+    color: var(--violeta-oscuro);
+    margin: 0;
+}
+
+.fecha {
+    font-size: 1rem;
+    color: var(--gris);
+}
+
+.tiempo-actual {
+    padding-left: 1.1rem;
+    margin: 1.5em;
+}
+
+.temperatura {
+    text-align: left;
+    color: var(--violeta-oscuro);
+    display: inline-block;
+}
+
+.valor {
+    font-size: 10rem;
+    display: inline;
+    font-weight: bold;
+    padding-right: 1rem;
+}
+
+.estado {
+    font-size: 1rem;
+}
+
+.imagen-tiempo {
+    display: inline-block;
+}
+
+.imagen-tiempo img {
+    height: 330px;
+}
+
+.detalles {
+    color: var(--gris);
+    font-size: 1rem;
+}
+
+.detalles p {
+    color: var(--violeta-claro);
+}
+
+.detalles strong {
+    color: var(--violeta-oscuro);
+}
+
+.prevision {
+    color: var(--violeta-oscuro);
+}
+
+.prevision h2 {
+    padding-bottom: 0.7rem;
+    border-bottom: var(--borde);
+    font-size: 1rem;
+
+}
+
+.capsula{
+    background-color: var(--violeta-oscuro);
+    border-radius: 5px;
+    padding: 1.5px;
+}
+
+table {
+    margin: 0px auto;
+    border-collapse: collapse;
+}
+
+th {
+    color: rgb(251, 234, 255);
+}
+
+td{
+    padding: 5px 2rem;
+    text-align: center;
+}
+
+td:not(:last-child), th:not(:last-child) {
+    border-right: var(--borde);
+}
+
+.iconos img {
+    height: 30px;
+}
+
+.maximas {
+    font-size: 1rem;
+    color: var(--violeta-oscuro);
+    font-weight: bold;
+}
+
+.minimas {
+    font-size: 0.9rem;
+    color: var(--gris);
+}

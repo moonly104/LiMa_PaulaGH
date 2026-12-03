@@ -1,0 +1,98 @@
+:root {
+    --color-fondo: bisque;
+    --sombra: black;
+    --color-letras: white;
+    --circulo1: tomato;
+    --circulo2: rgba(72, 197, 238, 0.5);
+    --circulo3-1: yellow;
+    --circulo3-2: orangered;
+    --circulo4: rgba(95, 63, 157, 0.75);
+}
+
+
+
+body{
+    background-color: var(--color-fondo);
+}
+
+.circulos {
+    width: 350px;
+    margin: 3rem auto;
+}
+
+.circulo {
+    position: relative;
+    overflow: hidden;
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    margin-bottom: 2rem;
+    background-size: cover;
+    box-shadow: 5px 10px 15px var(--sombra); 
+    
+}
+.ocupado {
+    color: var(--color-letras);
+    box-sizing: border-box;
+    position: absolute;
+    text-align: center;
+    
+}
+
+.arriba {
+    background-color: rgb(214 90 66);
+    top: 0px;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    padding-top: 90px;
+}
+
+.derecha {
+    background-color: var(--circulo2);
+    top: 0;
+    left: 50%;
+    width: 50%;
+    height: 100%;
+    padding-top: 170px;
+
+}
+.abajo {
+    background-color: var(--circulo3-2);
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    padding-top: 70px;
+    background: linear-gradient(50deg, var(--circulo3-1) 0%, var(--circulo3-2) 100%);
+}
+
+.izquierda {
+    background-color: var(--circulo4);
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;    
+    padding-top: 170px;
+}
+
+.c1 {
+    background-image: url(https://picsum.photos/id/1018/600/600);
+}
+
+.c2 {
+    background-repeat: repeat;
+    background-size: 60px;
+    background: url(https://picsum.photos/id/1015/600/600);
+}
+
+.c3 {
+    background-image: url(https://picsum.photos/id/1016/600/600);
+}
+
+.c4 {
+    background-size: 100% 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(https://picsum.photos/id/1019/600/600);
+}

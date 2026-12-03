@@ -1,0 +1,52 @@
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    border: 1px solid black;
+    background-color: rgb(210, 210, 210);
+}
+
+a {
+    text-decoration: none;
+    display: block;
+    color: black;
+    padding: 0.25rem;
+}
+
+a:hover {
+    background-color: aquamarine;
+    color: blue;
+}
+
+nav {
+    width: 200px;
+}
+
+ul > li {
+    position: relative;
+}
+
+ul > li > ul {
+    display: none;
+    position: absolute;
+    width: max-content;
+    left: 100%;
+    top: 0;
+}
+
+ul > li:hover > ul {
+    display: block;
+}
+
+.centrar {
+    display: none;
+    position: absolute;
+    width: max-content;
+    top: -100%;
+}
+
+li:hover > .centrar {
+    display: block;
+}

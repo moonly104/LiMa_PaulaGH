@@ -32,6 +32,7 @@ body {
     box-shadow: 0 8px 30px #00000018;
 
     /* TODO: establecer el contexto de posicionamiento */
+    position: relative;
 }
 
 .producto img {
@@ -96,5 +97,20 @@ body {
     font-weight: bold;
 }
 
+/* BOTONES */
 
-
+button {
+    background-color: white;
+    box-shadow: 5px 5px 5px grey;
+    position: relative;
+    text-align: center;
+    display: block;
+    border: none;
+    border-radius: 50%;
+    margin-bottom: 5px;
+    height: 45px;
+    width: 45px;
+    font-size: 1.5rem;
+    left: 370px;
+    bottom: 580px;
+}

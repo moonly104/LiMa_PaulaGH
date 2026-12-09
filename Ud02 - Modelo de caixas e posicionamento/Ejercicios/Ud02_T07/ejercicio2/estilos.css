@@ -8,7 +8,6 @@
 body {
     margin: 0;
     padding: 50px 30px;
-
     font-family: Arial, Helvetica, sans-serif;
     color: #293747;
     background: #edf1f5;
@@ -36,12 +35,12 @@ body {
 .tarjeta {
     display: inline-block;
     min-width: 0;
-
     overflow: hidden;
     background: white;
     border-radius: 12px;
     box-shadow: 0 5px 18px #00000012;
     width: calc((100% - 5rem) / 3);
+    position: relative;
 }
 
 .tarjeta + .tarjeta{
@@ -76,26 +75,22 @@ body {
 
 .acciones {
     position: absolute;
-    top: 2rem;
-    right: 2rem;
+    top: 5px;
+    right: 5px;
+}
+
+.favorito:hover, .guardar:hover {
+    background-color: #2664d0;
+    color: white;
 }
 
 .favorito, .guardar {
     background-color: white;
     display: inline-block;
-    text-align: center;
     position: relative;
-    border: none;
-    height: 20px;
-    width: 20px;
-    padding: 3px;
     border-radius: 50%;
-
-}
-
-.favorito:hover, .guardar:hover {
-    background-color: #477ebd;
-    color: white;
-    text-align: center;
-    padding: 3px;
+    cursor: pointer;
+    border: none;
+    height: 25px;
+    width: 25px;
 }

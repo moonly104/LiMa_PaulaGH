@@ -9,7 +9,6 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 50px;
-
     font-family: Arial, Helvetica, sans-serif;
     color: #e8edf5;
     background: #182230;
@@ -20,7 +19,6 @@ body {
 .menu {
     width: 250px;
     padding: 25px 15px;
-
     background: #243247;
     border-radius: 12px;
 }
@@ -42,26 +40,25 @@ body {
 .menu li {
     margin-bottom: 8px;
     border-radius: 7px;
-
     background: #304159;
     transition: background-color 0.2s;
+    position: relative;
 }
 
 .menu a {
     display: block;
     padding: 13px 15px;
-
     color: #dce5f1;
     text-decoration: none;
 }
 
-.menu li:nth-child(1) {
-    background-color: #3574d3;
+.menu li:hover {
+    left: 5px;
+    background-color: #3c83d7;
 }
 
-.menu li:hover {
-    position: relative;
-    background-color: #6687b8;
-    border-radius: 12px;
-    left: 10px;
+.menu li.activo {
+    background-color: #2664d0;
 }
+
+

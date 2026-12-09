@@ -24,7 +24,6 @@ body {
 /* TARJETA DE PRODUCTO */
 
 .producto {
-    position: relative;
     width: 360px;
     height: 600px;
     margin: calc((100vh - 670px) / 2) auto 0;
@@ -33,6 +32,7 @@ body {
     box-shadow: 0 8px 30px #00000018;
 
     /* TODO: establecer el contexto de posicionamiento */
+    position: relative;
 }
 
 .producto img {
@@ -99,22 +99,18 @@ body {
 
 /* BOTONES */
 
-.acciones {
-    position: absolute;
-    left: 105%;
-    top: 0;
-}
-
 button {
-    box-shadow: 5px 10px 15px grey;
     background-color: white;
+    box-shadow: 5px 5px 5px grey;
     position: relative;
+    text-align: center;
     display: block;
     border: none;
     border-radius: 50%;
-    height: 35px;
-    width: 35px;
-    padding: 5px;
-    margin: 5px;
-    font-size: 1.25rem;
+    margin-bottom: 5px;
+    height: 45px;
+    width: 45px;
+    font-size: 1.5rem;
+    left: 370px;
+    bottom: 580px;
 }

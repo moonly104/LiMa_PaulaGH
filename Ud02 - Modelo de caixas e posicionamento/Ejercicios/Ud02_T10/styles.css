@@ -1,0 +1,40 @@
+.arriba {
+    text-align: center;
+    position: sticky;
+    display: block;
+    background-color: #202c36;
+    color: white;
+    padding: 5px;
+    top: 0;
+
+}
+
+.arriba p {
+    font-family:'Times New Roman', Times, serif;
+    padding-top: 12px;
+    font-size: 10px;
+    margin: 0;
+}
+
+.arriba .titulo {
+
+    font-size: 30px;
+    margin: 0;
+}
+
+.arriba i {
+    font-size: 8px;
+    padding-bottom: 5px;
+}
+
+.ribbon {
+    background-color: #a62d2d;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    color: white;
+}
+
+a {
+    
+}

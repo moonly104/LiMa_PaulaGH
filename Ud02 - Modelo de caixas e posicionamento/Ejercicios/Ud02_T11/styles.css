@@ -1,0 +1,41 @@
+a {
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+    text-align: center;
+}
+
+ul {
+    background-color: grey;
+    border: 1px solid gray;
+    list-style-type: none;
+    display: flex;
+    max-width: 600px;
+    max-height: 50px;
+    padding: 0;
+}
+
+li {
+    border: 1px solid rgb(50, 113, 250);
+    background-color: #5c9bd6;
+    margin: 0;
+}
+
+.n1 li {
+    display: inline-flex;
+    margin-right: auto;
+}
+
+.n2 li {
+    display: inline-flex;
+    margin-left: auto;
+}
+
+.n3 > ul > li {
+    flex: 1;
+}
+
+.n4 li {
+
+}
+
